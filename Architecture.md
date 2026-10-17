@@ -4,15 +4,19 @@ How Interview Journey is put together, in one page. The full description is [`do
 
 ## The layering
 
-```text
-Methodology (platform-independent, canonical)
-  core/  frameworks/  workflows/  schemas/  outputs/
-        ↓
-The canonical Skill: skills/interview-journey/
-        ↓
-Platform packaging: claude/  chatgpt/  .claude-plugin/
-        ↓
-Package scripts: scripts/
+```mermaid
+flowchart TD
+    M["<b>Methodology</b> (canonical, platform-independent)<br/>core · frameworks · workflows · schemas · outputs"]
+    S["<b>The Skill</b><br/>skills/interview-journey<br/>used by Claude, Codex, Cursor, ChatGPT Plugin"]
+    C["<b>claude/</b><br/>Project · external kit"]
+    G["<b>chatgpt/</b><br/>Plugin sources · Custom GPT (deprecated)"]
+    P["<b>scripts/</b><br/>package builds → dist/"]
+    M --> S
+    M --> C
+    M --> G
+    S --> P
+    C --> P
+    G --> P
 ```
 
 Methodology lives once, in the repository. Packaging adapts it for each platform and never redefines rules, scoring, or enums.
