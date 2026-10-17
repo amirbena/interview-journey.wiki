@@ -34,11 +34,11 @@ Want the whole path end to end? Ask for a full preparation pass: [`full-intervie
 
 | Stage | Go to |
 | --- | --- |
-| Before applying or after first contact | [[Capabilities]]: Understand role, resume, stage; then Assess fit and plan |
-| Preparing for a specific round | [[Capabilities]]: Prepare for the interview |
-| Rehearsing | [[Capabilities]]: Practice and coach |
-| After a round | [[Capabilities]]: After the interview |
-| Offer in hand | [[Capabilities]]: Offer and negotiation |
+| Before applying or after first contact | [Capabilities](Capabilities): Understand role, resume, stage; then Assess fit and plan |
+| Preparing for a specific round | [Capabilities](Capabilities): Prepare for the interview |
+| Rehearsing | [Capabilities](Capabilities): Practice and coach |
+| After a round | [Capabilities](Capabilities): After the interview |
+| Offer in hand | [Capabilities](Capabilities): Offer and negotiation |
 
 ## Not sure where something lives?
 

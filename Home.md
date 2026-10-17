@@ -25,7 +25,7 @@ This Wiki is **navigational only**. It points you to the capability that fits yo
 
 | Page | Purpose |
 | --- | --- |
-| [[Which capability do I need?|Which-Capability-Do-I-Need]] | Journey stage or situation to capability and workflow |
-| [[Capabilities]] | Capabilities grouped by stage, with canonical sources |
-| [[Canonical source map|Canonical-Source-Map]] | Concern to canonical file, and who owns it |
-| [[Contributing to the Wiki|Contributing-to-the-Wiki]] | Contributor entry point and the maintenance rule |
+| [Which capability do I need?](Which-Capability-Do-I-Need) | Journey stage or situation to capability and workflow |
+| [Capabilities](Capabilities) | Capabilities grouped by stage, with canonical sources |
+| [Canonical source map](Canonical-Source-Map) | Concern to canonical file, and who owns it |
+| [Contributing to the Wiki](Contributing-to-the-Wiki) | Contributor entry point and the maintenance rule |

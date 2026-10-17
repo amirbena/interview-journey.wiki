@@ -37,4 +37,4 @@ If a Wiki page disagrees with a canonical file, the canonical file is correct an
 | Change the Skill or a platform package | [`policies/packaging-rules.md`](https://github.com/amirbena/interview-journey/blob/main/policies/packaging-rules.md) first |
 | Branch, PR, or merge | [`policies/git-workflow.md`](https://github.com/amirbena/interview-journey/blob/main/policies/git-workflow.md) |
 | Release or changelog | [`policies/release-and-changelog.md`](https://github.com/amirbena/interview-journey/blob/main/policies/release-and-changelog.md) |
-| Find a capability by interview stage | [[Which capability do I need?|Which-Capability-Do-I-Need]] |
+| Find a capability by interview stage | [Which capability do I need?](Which-Capability-Do-I-Need) |
