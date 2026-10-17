@@ -27,5 +27,6 @@ This Wiki is **navigational only**. It points you to the capability that fits yo
 | --- | --- |
 | [Which capability do I need?](Which-Capability-Do-I-Need) | Journey stage or situation to capability and workflow |
 | [Capabilities](Capabilities) | Capabilities grouped by stage, with canonical sources |
+| [Architecture](Architecture) | How the methodology, Skill, and packaging fit together |
 | [Canonical source map](Canonical-Source-Map) | Concern to canonical file, and who owns it |
 | [Contributing to the Wiki](Contributing-to-the-Wiki) | Contributor entry point and the maintenance rule |
